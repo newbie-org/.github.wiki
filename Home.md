@@ -4,5 +4,5 @@
 
 ## Architecture ##
 
-EventStroming : https://miro.com/welcomeonboard/YUs0Ylp6VmN5RFpoR0FjOWFxdEJSN3ozVTZ1eUpNZWJqZnpia0QwS0UzbXBHemFiMlpxSUxaaVRRQUFacDZXdHwzNDU4NzY0NTMyNTEyMjUxNTM4fDI=?share_link_id=369406255015
+EventStroming : https://miro.com/app/board/uXjVMwHa2mM=/
 
